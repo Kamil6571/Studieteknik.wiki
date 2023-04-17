@@ -1,4 +1,4 @@
-Welcome to the Studieteknik wiki!
+![Shot](https://user-images.githubusercontent.com/118271721/232403223-a3e2d884-1cb4-413f-a9a9-0ed79a83758c.PNG)Welcome to the Studieteknik wiki!
 
 # Studieteknik
 
