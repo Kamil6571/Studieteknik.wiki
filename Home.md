@@ -15,3 +15,6 @@ Welcome to the Studieteknik wiki!
 * [Blockquotes](https://www.markdowntutorial.com/lesson/5/)
 * [Lists](https://www.markdowntutorial.com/lesson/6/)
 * [Paragraphs](https://www.markdowntutorial.com/lesson/7/)
+
+
+### [My board](https://github.com/users/Kamil6571/projects/1/views/1)
