@@ -53,3 +53,9 @@ Use Story for søgemaskimen for H1 forløb
 ![zadanie c#](https://user-images.githubusercontent.com/118271721/232445846-91067e2b-2f6b-47b5-85df-ede5ddad3d3d.PNG)
 
 
+# Rapport 
+* [Rapport.pdf](https://github.com/Kamil6571/Studieteknik/files/11249022/Rapport.pdf)
+
+
+
+
