@@ -47,5 +47,6 @@ Use Story for søgemaskimen for H1 forløb
 
 ![zadanie 6](https://user-images.githubusercontent.com/118271721/232444091-99deda8d-4ec9-4a39-af8d-d4714c740750.PNG)
 
+* Jeg tror ikke, jeg helt forstod alt, men jeg prøvede mit bedste, jeg gemte min c# programmeringskode til de næste opgaver
 
 
