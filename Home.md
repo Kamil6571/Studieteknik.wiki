@@ -18,3 +18,6 @@ Welcome to the Studieteknik wiki!
 
 
 ### [My board](https://github.com/users/Kamil6571/projects/1/views/1)
+
+
+Softwareudviklingsmodel
