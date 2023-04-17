@@ -2,7 +2,7 @@ Welcome to the Studieteknik wiki!
 
 # Studieteknik
 
-### tekst : Målpind : Se målpind
+### : Målpind : 
 
 
 ### Mark Down : [Tutorial](https://www.markdowntutorial.com)
