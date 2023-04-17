@@ -54,6 +54,9 @@ Use Story for søgemaskimen for H1 forløb
 
 
 # Rapport 
+
+* her har jeg udarbejdet en lille rapport om det arbejde, du har udarbejdet
+
 * [Rapport.pdf](https://github.com/Kamil6571/Studieteknik/files/11249022/Rapport.pdf)
 
 
