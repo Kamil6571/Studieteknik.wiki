@@ -32,5 +32,8 @@ Softwareudviklingsmodel
 * Muliggør løbende test og levering af værdifulde funktionaliteter, takket være hvilke vi hurtigt vil være i stand til at tilpasse vores produkt til brugernes og markedets behov.
 
 * Muliggør fleksibilitet og lydhørhed over for ændringer, hvilket gør vores produkt mere konkurrencedygtigt og skræddersyet til kundernes behov.
+
+Use Story for søgemaskimen for H1 forløb
+
 ![zadanie 6](https://user-images.githubusercontent.com/118271721/232441392-936c9d71-ab76-40e0-b55c-43625bc39d22.PNG)
 
