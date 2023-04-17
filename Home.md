@@ -43,6 +43,9 @@ Use Story for søgemaskimen for H1 forløb
 
 ![image](https://user-images.githubusercontent.com/118271721/232443712-d01ff852-62a8-46ba-8479-b9ce836716b8.png)
 
+* nedenfor er mit diagram, som jeg lavede, da jeg lavede min kode i c#
+
+![zadanie 6](https://user-images.githubusercontent.com/118271721/232444091-99deda8d-4ec9-4a39-af8d-d4714c740750.PNG)
 
 
 
