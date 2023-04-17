@@ -1,5 +1,4 @@
 
-![zadanie 6](https://user-images.githubusercontent.com/118271721/232441206-0ce2426e-6193-43fa-80d2-fea7cebd4dd5.PNG)
 Welcome to the Studieteknik wiki!
 
 # Studieteknik
