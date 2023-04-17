@@ -38,6 +38,11 @@ Use Story for søgemaskimen for H1 forløb
 
 # Øvelse -Usecase
 
+* her er et eksempel på, hvordan det kan se ud
+
+
+![image](https://user-images.githubusercontent.com/118271721/232443712-d01ff852-62a8-46ba-8479-b9ce836716b8.png)
+
 
 
 
