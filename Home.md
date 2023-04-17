@@ -35,5 +35,5 @@ Softwareudviklingsmodel
 
 Use Story for søgemaskimen for H1 forløb
 
-![zadanie 6](https://user-images.githubusercontent.com/118271721/232441392-936c9d71-ab76-40e0-b55c-43625bc39d22.PNG)
+
 
