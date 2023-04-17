@@ -49,4 +49,7 @@ Use Story for søgemaskimen for H1 forløb
 
 * Jeg tror ikke, jeg helt forstod alt, men jeg prøvede mit bedste, jeg gemte min c# programmeringskode til de næste opgaver
 
+* her er et lille skærmbillede af hvad jeg gjorde
+![zadanie c#](https://user-images.githubusercontent.com/118271721/232445846-91067e2b-2f6b-47b5-85df-ede5ddad3d3d.PNG)
+
 
