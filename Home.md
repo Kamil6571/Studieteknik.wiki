@@ -21,3 +21,13 @@ Welcome to the Studieteknik wiki!
 
 
 Softwareudviklingsmodel
+
+* Reducer produktudviklingstiden og lever værdifulde funktionaliteter til brugerne hurtigere.
+
+* Tilpas dig til skiftende kunde- og markedskrav, så vores produkt altid er up-to-date og konkurrencedygtigt.
+
+* Forbedre kommunikationen i teamet takket være regelmæssige møder og en iterativ tilgang, som giver mulighed for en bedre forståelse af projektmål og levering af et bedre kvalitetsprodukt.
+
+* Muliggør løbende test og levering af værdifulde funktionaliteter, takket være hvilke vi hurtigt vil være i stand til at tilpasse vores produkt til brugernes og markedets behov.
+
+* Muliggør fleksibilitet og lydhørhed over for ændringer, hvilket gør vores produkt mere konkurrencedygtigt og skræddersyet til kundernes behov.
